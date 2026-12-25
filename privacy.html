@@ -19,24 +19,25 @@
     <a href="disclaimer.html">Disclaimer</a>
   </nav>
 
-  <p class="updated">Last updated: August 8, 2026</p>
+  <p class="updated">Last updated: December 26, 2026</p>
 
   <div class="card">
     <p>This Privacy Policy explains what information the Deen app (the &ldquo;App&rdquo;) collects, how it is used, and the choices you have. We aim to collect as little personal information as possible, and every optional field is exactly that &mdash; optional.</p>
 
     <h2>Information We Collect</h2>
-    <p>&bull; Account identity: if you choose to sign in with Apple or Google, we receive a unique account ID and, depending on what you share with that provider, your name and email address.</p>
+    <p>&bull; Account identity: if you choose to sign in with Apple or Google, we receive a unique account ID and, depending on what you share with that provider, your name, email address, and profile picture.</p>
     <p>&bull; Optional profile details: if you choose to fill them in, your name, email, phone number, city, country, age, and gender. None of these are required to use the App.</p>
-    <p>&bull; App activity synced to your account (only if signed in): tasbih (dhikr) counts, and Qur'an reading/listening progress (which surahs and ayahs you've reached), so this data can follow you across your devices.</p>
-    <p>&bull; Location: with your permission, your device's location is used on-device to calculate prayer times and Qibla direction. Location is not stored on our servers or sent to any third party by the App.</p>
+    <p>&bull; App activity synced to your account (only if signed in): tasbih (dhikr) counts, Qur'an reading/listening progress (which surahs and ayahs you've reached), which daily prayers you mark as done, and which Ramadan days you mark as fasted or not fasted, so this data can follow you across your devices. If you do not sign in, it stays on your device.</p>
+    <p>&bull; Location: with your permission, your device's location is used to calculate prayer times and Qibla direction. These calculations happen on your device, and your location is not stored on our servers or saved to your account. To show the name of your town and to choose settings that suit your country, your device sends its coordinates to the place lookup service that comes with it (Apple's on iPhone and iPad; usually Google's on Android). We do not send it your account identity.</p>
+    <p>&bull; City search: instead of using your location, you can choose a city by hand. What you type is sent to the same Apple or Google service to find matching places. On Android, if the country of the city you choose has more than one time zone, that city's approximate coordinates are sent to the AlAdhan prayer times service (aladhan.com) to find its time zone. The city you choose is saved only on your device.</p>
     <p>&bull; Notifications: if enabled, used only to send local prayer-time reminders on your device.</p>
-    <p>&bull; Content requests: to display Qur'an text, translations, recitation audio, and Hadith, the App fetches content from third-party content providers (the Quran.com Content API and the fawazahmed0 Hadith API) over the network. As with any network request, your device's IP address is visible to those providers when it does &mdash; we do not send them your account identity or any other information collected above.</p>
+    <p>&bull; Content requests: to display Qur'an text and translations and play recitation audio, the App fetches content from a third-party content provider (the Quran.com Content API) over the network. Some other content and settings, such as duas, are fetched from our Google Firebase database. Hadith are built into the App and need no request. As with any network request, your device's IP address is visible to the services the App contacts, including the place lookup services above &mdash; we do not send Quran.com or those lookup services your account identity or any other information collected above, apart from the location and city details described here.</p>
 
     <h2>How We Use Information</h2>
     <p>Information you provide is used solely to operate the App's features: authenticating your account, syncing your progress across devices, and personalizing the experience. We do not sell your personal information, and we do not use it for advertising.</p>
 
     <h2>Where Data Is Stored</h2>
-    <p>Signed-in account data (profile, tasbih progress, reading progress) is stored using Google Firebase (Authentication and Realtime Database), a third-party cloud service. Access to your data in our database is restricted to your own account. If you do not sign in, this data stays only on your device.</p>
+    <p>Signed-in account data (profile, tasbih counts, Qur'an reading progress, prayers marked as done, and fasting days) is stored using Google Firebase (Authentication and Realtime Database), a third-party cloud service. Access to your data in our database is restricted to your own account. If you do not sign in, this data stays only on your device.</p>
 
     <h2>Your Choices</h2>
     <p>You can use the App without signing in or filling in any profile details. If signed in, you can edit or clear your profile at any time in Settings, and you can permanently delete your account and all associated synced data from Settings &rarr; Delete Account. Deleting your account is irreversible.</p>
